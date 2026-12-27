@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: user-api
-          image: me-west1-docker.pkg.dev/robusta-development/development/crash-demo:v1
+          image: us-central1-docker.pkg.dev/genuine-flight-317411/fixtures/crash-demo:v1
           ports:
             - containerPort: 5000
           livenessProbe:
